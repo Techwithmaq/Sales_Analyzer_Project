@@ -1,0 +1,7 @@
+Total Revenue: $437507.00
+Sales per Product:
+Laptop: 7 units
+Mouse: 21 units
+Keyboard: 11 units
+Monitor: 6 units
+Highest Selling Product: Mouse
